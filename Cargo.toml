@@ -7,7 +7,7 @@ thiserror = "2.0.21"
 serde_json = { features = [
 	"preserve_order",
 	"unbounded_depth",
-], version = "1.0.154" }
+], version = "1.0.157" }
 
 [workspace.package]
 authors = ["Davy Duperron <yamafaktory@gmail.com>"]
