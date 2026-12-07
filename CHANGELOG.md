@@ -6,7 +6,7 @@ All notable changes to `jql` are documented here.
 
 ### Bug fixes
 
-- deps: update serde_json to 1.0.157 and refresh dependencies
+- deps: update serde_json to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650, and refresh dependencies
 
 ## [9.0.5] - 2026-11-15
 
