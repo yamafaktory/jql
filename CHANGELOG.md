@@ -2,6 +2,12 @@
 
 All notable changes to `jql` are documented here.
 
+## [unreleased]
+
+### Bug fixes
+
+- deps: update serde_json to 1.0.157 and refresh dependencies
+
 ## [9.0.5] - 2026-11-15
 
 ### Performance
