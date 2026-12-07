@@ -170,7 +170,7 @@ dependencies = [
 
 [[package]]
 name = "jql-parser"
-version = "9.0.5"
+version = "9.0.6"
 dependencies = [
  "thiserror",
  "winnow",
@@ -188,7 +188,7 @@ dependencies = [
 
 [[package]]
 name = "jql-runner"
-version = "9.0.5"
+version = "9.0.6"
 dependencies = [
  "indexmap",
  "jql-parser",

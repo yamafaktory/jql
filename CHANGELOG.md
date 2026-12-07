@@ -2,7 +2,7 @@
 
 All notable changes to `jql` are documented here.
 
-## [unreleased]
+## [9.0.6] - 2026-12-07
 
 ### Bug fixes
 
